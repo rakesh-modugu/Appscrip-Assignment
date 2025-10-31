@@ -1,70 +1,59 @@
-# Getting Started with Create React App
+#  Appscrip Product Listing Page
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A fully responsive, pixel-perfect **Product Listing Page (PLP)** built with **React.js** and **Pure CSS** for an e-commerce platform. This project demonstrates modern web development practices, SEO optimization, and clean code architecture.
 
-## Available Scripts
+![Project Preview](https://img.shields.io/badge/React-18.3.1-61DAFB?style=for-the-badge&logo=react&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-Pure-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-1.7.7-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🎯 Project Overview
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+This project is a **Product Listing Page** that replicates a real-world e-commerce interface with:
+- Dynamic product fetching from [Fake Store API](https://fakestoreapi.com/)
+- Advanced filtering and sorting capabilities
+- Fully responsive design (Desktop, Tablet, Mobile)
+- SEO-optimized with semantic HTML and meta tags
+- Clean, maintainable code following React best practices
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+**Live Demo:** [View Live Site](https://appscrip-task-rocky.netlify.app)  
+**GitHub Repo:** [View Source Code](https://github.com/yourusername/Appscrip-task-Rocky)
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## ✨ Features
 
-### `npm run build`
+### 🚀 Core Features
+- ✅ **Dynamic Product Loading** - Fetches real product data from Fake Store API
+- ✅ **Category Filtering** - Filter products by categories dynamically
+- ✅ **Sort Options** - Sort by price (low/high), newest, popular, recommended
+- ✅ **Responsive Design** - Perfect on all devices (mobile-first approach)
+- ✅ **SEO Optimized** - Semantic HTML, meta tags, structured data
+- ✅ **Loading States** - Elegant loading, error, and empty states
+- ✅ **Accessible** - ARIA labels, keyboard navigation support
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 🎨 UI/UX Features
+- Sticky header with navigation
+- Collapsible filter sidebar
+- Product cards with hover effects
+- Newsletter subscription form
+- Social media integration
+- Payment method icons
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🛠️ Tech Stack
 
-### `npm run eject`
+| Technology | Purpose |
+|------------|---------|
+| **React.js 18.3.1** | Frontend framework |
+| **Pure CSS3** | Styling (no frameworks) |
+| **Axios 1.7.7** | API calls |
+| **Fake Store API** | Product data source |
+| **HTML5** | Semantic markup |
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 📂 Project Structure
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
